@@ -23,4 +23,4 @@ Accuracy: ~0.52 on MNIST dev split
 
 ## Related Work
 This project was part of my **Matura Thesis** on handwritten digit recognition.  
-[Read the thesis (PDF)](https://github.com/MaelvonBueren/portfolio/blob/main/HandwrittenDigitRecognition.pdf)
+[Read the thesis (PDF)](https://github.com/MaelvonBueren/matura-thesis/blob/main/HandwrittenDigitRecognition.pdf)
